@@ -1,28 +1,12 @@
-import Header from "@/components/header/Header";
-import Hero from "@/components/landingpage/hero";
-import About from "@/components/landingpage/About";
-// import AboutExtra from "@/components/landingpage/aboutt";
-import Services from "@/components/landingpage/services";
-import Footer from "@/components/footer/footer";
+import type { Metadata } from "next";
+import OccurrenceLanding from "@/components/occurrence/OccurrenceLanding";
+
+export const metadata: Metadata = {
+  title: "Occurrence — Kailash K. Shrestha | Kalā Kāya",
+  description: "Explore Occurrence before the Federal Democratic Republic of Nepal by Kailash K. Shrestha in a visual story from Kalā Kāya.",
+  alternates: { canonical: "https://kalakaya.art/" },
+};
 
 export default function Page() {
-  return (
-    <main className="min-h-screen bg-white">
-      {/* Header Section */}
-      <Header />
-
-      {/* Hero Section */}
-      <Hero />
-
-      {/* About Sections */}
-      <About />
-      {/* <AboutExtra /> */}
-
-      {/* Services Section */}
-      <Services />
-
-      {/* Footer Section */}
-      <Footer />
-    </main>
-  );
+  return <OccurrenceLanding />;
 }
